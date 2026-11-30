@@ -1,0 +1,7 @@
+services:
+  jobshield:
+    build: .
+    container_name: jobshield-ai
+    ports:
+      - "8501:8501"
+    restart: unless-stopped
