@@ -222,7 +222,7 @@ with text_tab:
     if st.button(
         "విశ్లేషించండి" if is_telugu else "Analyze Job Offer",
         key="text_analyze",
-        use_container_width=True
+        width="stretch"
     ):
 
         if job_message.strip():
@@ -259,7 +259,7 @@ with image_tab:
         st.image(
             uploaded_image,
             caption="Uploaded Job Screenshot",
-            use_container_width=True
+            width="stretch"
         )
 
         if st.button(
@@ -267,7 +267,7 @@ with image_tab:
             if is_telugu
             else "Analyze Screenshot",
             key="image_analyze",
-            use_container_width=True
+            width="stretch"
         ):
 
             with st.spinner("Extracting text using OCR..."):
@@ -352,7 +352,7 @@ with voice_tab:
             if is_telugu
             else "Analyze Voice",
             key="voice_analyze",
-            use_container_width=True
+            width="stretch"
         ):
 
             with st.spinner("Converting voice to text..."):
